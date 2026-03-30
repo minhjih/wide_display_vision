@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>WideDisplayVision</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>com.wdv.widedisplayvision</string>
+
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleExecutable</key>
+    <string>WideDisplayVision</string>
+
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+
+    <key>NSHighResolutionCapable</key>
+    <true/>
+
+    <!-- Camera access for head / hand tracking -->
+    <key>NSCameraUsageDescription</key>
+    <string>Camera is used for head tracking and pinch gesture detection.</string>
+
+    <!-- Screen recording for virtual display capture -->
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Screen capture is used to mirror the virtual display content.</string>
+
+    <!-- Accessibility for posting synthetic mouse events -->
+    <key>NSAccessibilityUsageDescription</key>
+    <string>Accessibility is required to forward clicks to the virtual display.</string>
+</dict>
+</plist>
